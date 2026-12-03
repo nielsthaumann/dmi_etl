@@ -76,13 +76,13 @@ For database migration, decompress with Gzip or 7z (adapt the code below to matc
 "C:\Program Files\Git\usr\bin\gzip.exe" -dc dmi_etl.sql.gz | docker exec -i -e PGPASSWORD=pass dmi_etl_database psql -U nth -d dmi_etl -v ON_ERROR_STOP=1
 ```
 
-**Python package**
+**Install the Python package**
 
---- WILL BE ADDED LATER ---
+To install the package and all required Python dependencies directly from GitHub, run the following shell command:
 
-* How/where to download your program
-* Any modifications needed to be made to files/folders
-
+```bash
+pip install git+https://github.com/nielsthaumann/dmi_etl
+```
 
 <br>
 
