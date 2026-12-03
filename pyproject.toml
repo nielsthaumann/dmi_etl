@@ -1,0 +1,7 @@
+[tool.setuptools]
+py-modules = ["dmi_etl"]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["api*", "condb*", "extract*", "load*", "transform*", "weather_app*"]
+namespaces = true
