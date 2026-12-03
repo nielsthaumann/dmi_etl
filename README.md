@@ -78,6 +78,8 @@ For database migration, decompress with Gzip or 7z (adapt the code below to matc
 
 **Install the Python package**
 
+To install the package and all required Python dependencies directly from GitHub, run the following shell command:
+
 ```bash
 pip install git+https://github.com/nielsthaumann/dmi_etl
 ```
